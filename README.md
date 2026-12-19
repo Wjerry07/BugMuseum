@@ -3,6 +3,8 @@
 > **A museum of bugs you can actually play with.**  
 > 一个你可以亲手把程序搞崩的博物馆。
 
+**[在线试玩](https://wjerry07.github.io/BugMuseum/)** · [从「消失的钱」开始](https://wjerry07.github.io/BugMuseum/#bug-1) · [浏览全部展品](CATALOG.md)
+
 ![BugMuseum 首页](preview.png)
 
 现有 **128 件展品，11 个分类**。[查看完整馆藏与触发方法](CATALOG.md)。输入三位编号可快速定位，筛选后可用上一件和下一件在选定范围内漫游。
@@ -43,7 +45,7 @@ npm test
 
 ## GitHub Pages
 
-建议将本目录作为独立仓库。将构建后的 `dist/` 内容发布到专用的 `gh-pages` 分支根目录，在 Pages 设置中选用该分支的根目录。相对资源路径和哈希路由支持仓库子路径。
+本站从 `gh-pages` 分支根目录发布。更新网站时，运行 `npm run build` 和 `npm test`，将 `dist/` 中的文件发布到该分支根目录，并保留空文件 `.nojekyll`。仅推送到 `main` 不会更新线上版本。
 
 ## 实测与模拟
 
